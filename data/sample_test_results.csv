@@ -1,0 +1,316 @@
+test_name,execution_id,timestamp,status,duration,error_message,environment
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1001,2026-12-01T08:00:00Z,FAIL,11313,AssertionError: expected widget count 6 but was 3 (page still loading),ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1001,2026-12-01T08:01:00Z,PASS,3333,,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1001,2026-12-01T08:06:00Z,PASS,2710,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1001,2026-12-01T08:07:00Z,PASS,7218,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1001,2026-12-01T08:14:00Z,PASS,1554,,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1001,2026-12-01T08:15:00Z,PASS,3070,,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1001,2026-12-01T08:15:00Z,PASS,3216,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1001,2026-12-01T08:26:00Z,FAIL,2421,AssertionError: expected 10 rows but got 9 on page 2,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1001,2026-12-01T08:26:00Z,PASS,4742,,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1001,2026-12-01T08:30:00Z,PASS,3199,,ci-chrome
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1001,2026-12-01T08:31:00Z,PASS,6384,,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1001,2026-12-01T08:37:00Z,PASS,2544,,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1001,2026-12-01T08:39:00Z,FAIL,991,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/auth/test_login.py::test_logout,build-1002,2026-12-01T20:05:00Z,PASS,1947,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1002,2026-12-01T20:05:00Z,PASS,3627,,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1002,2026-12-01T20:06:00Z,PASS,3150,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1002,2026-12-01T20:07:00Z,PASS,2136,,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1002,2026-12-01T20:08:00Z,FAIL,806,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1002,2026-12-01T20:10:00Z,PASS,3982,,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1002,2026-12-01T20:14:00Z,PASS,2521,,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1002,2026-12-01T20:15:00Z,PASS,3431,,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1002,2026-12-01T20:19:00Z,PASS,6998,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1002,2026-12-01T20:31:00Z,FAIL,8854,TimeoutError: Timed out 5000ms waiting for selector '#chart-widget' to be visible,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1002,2026-12-01T20:34:00Z,PASS,7368,,ci-firefox
+tests/reports/test_export.py::test_export_report_pdf,build-1002,2026-12-01T20:37:00Z,PASS,5027,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1002,2026-12-01T20:38:00Z,FAIL,2659,AssertionError: expected 10 rows but got 9 on page 2,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1003,2026-12-02T08:02:00Z,FAIL,2675,AssertionError: expected 10 rows but got 9 on page 2,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1003,2026-12-02T08:03:00Z,PASS,4548,,staging
+tests/auth/test_login.py::test_login_valid_user,build-1003,2026-12-02T08:06:00Z,PASS,2934,,staging
+tests/auth/test_login.py::test_logout,build-1003,2026-12-02T08:06:00Z,PASS,1991,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1003,2026-12-02T08:07:00Z,FAIL,892,AssertionError: expected 8.25 but got 8.5,staging
+tests/catalog/test_search.py::test_search_products,build-1003,2026-12-02T08:08:00Z,PASS,2987,,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1003,2026-12-02T08:12:00Z,PASS,8244,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1003,2026-12-02T08:28:00Z,PASS,3081,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1003,2026-12-02T08:30:00Z,PASS,2498,,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1003,2026-12-02T08:35:00Z,PASS,2680,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1003,2026-12-02T08:36:00Z,PASS,5718,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1003,2026-12-02T08:36:00Z,PASS,4450,,staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1003,2026-12-02T08:40:00Z,PASS,3272,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1004,2026-12-02T20:00:00Z,PASS,5013,,ci-chrome
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1004,2026-12-02T20:04:00Z,FAIL,6631,502 Bad Gateway from payments-api,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1004,2026-12-02T20:05:00Z,PASS,2607,,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1004,2026-12-02T20:13:00Z,FAIL,917,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1004,2026-12-02T20:15:00Z,PASS,3073,,ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1004,2026-12-02T20:16:00Z,FAIL,11272,TimeoutError: Timed out 5000ms waiting for selector '#chart-widget' to be visible,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1004,2026-12-02T20:18:00Z,PASS,2151,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1004,2026-12-02T20:18:00Z,FAIL,2482,AssertionError: expected 10 rows but got 9 on page 2,ci-chrome
+tests/auth/test_login.py::test_logout,build-1004,2026-12-02T20:29:00Z,PASS,1735,,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1004,2026-12-02T20:29:00Z,PASS,3046,,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1004,2026-12-02T20:29:00Z,PASS,3175,,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1004,2026-12-02T20:34:00Z,PASS,3369,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1004,2026-12-02T20:37:00Z,PASS,7763,,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1005,2026-12-03T08:07:00Z,PASS,2799,,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1005,2026-12-03T08:08:00Z,PASS,6260,,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1005,2026-12-03T08:12:00Z,PASS,3210,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1005,2026-12-03T08:13:00Z,PASS,2556,,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1005,2026-12-03T08:14:00Z,PASS,3178,,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1005,2026-12-03T08:16:00Z,FAIL,890,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1005,2026-12-03T08:18:00Z,PASS,7857,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1005,2026-12-03T08:18:00Z,PASS,4450,,ci-firefox
+tests/reports/test_export.py::test_export_report_pdf,build-1005,2026-12-03T08:19:00Z,PASS,5890,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1005,2026-12-03T08:23:00Z,PASS,1873,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1005,2026-12-03T08:24:00Z,PASS,3369,,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1005,2026-12-03T08:27:00Z,PASS,2803,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1005,2026-12-03T08:29:00Z,FAIL,2864,AssertionError: expected 10 rows but got 9 on page 2,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1006,2026-12-03T20:05:00Z,PASS,2750,,staging
+tests/catalog/test_search.py::test_search_products,build-1006,2026-12-03T20:10:00Z,PASS,2329,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1006,2026-12-03T20:10:00Z,FAIL,972,AssertionError: expected 8.25 but got 8.5,staging
+tests/orders/test_history.py::test_order_history_pagination,build-1006,2026-12-03T20:14:00Z,FAIL,2352,AssertionError: expected 10 rows but got 9 on page 2,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1006,2026-12-03T20:16:00Z,PASS,2534,,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1006,2026-12-03T20:18:00Z,PASS,8578,,staging
+tests/auth/test_login.py::test_logout,build-1006,2026-12-03T20:22:00Z,PASS,1617,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1006,2026-12-03T20:25:00Z,PASS,3039,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1006,2026-12-03T20:26:00Z,PASS,5751,,staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1006,2026-12-03T20:30:00Z,FAIL,3232,AssertionError: expected stock 9 but was 10 (concurrent update lost),staging
+tests/payments/test_refund.py::test_payment_refund,build-1006,2026-12-03T20:31:00Z,PASS,3138,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1006,2026-12-03T20:35:00Z,PASS,6154,,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1006,2026-12-03T20:35:00Z,FAIL,11302,AssertionError: expected widget count 6 but was 3 (page still loading),staging
+tests/auth/test_reset.py::test_password_reset_email,build-1007,2026-12-04T08:00:00Z,PASS,7049,,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1007,2026-12-04T08:07:00Z,FAIL,928,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1007,2026-12-04T08:11:00Z,PASS,3647,,ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1007,2026-12-04T08:12:00Z,PASS,4083,,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1007,2026-12-04T08:16:00Z,PASS,2403,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1007,2026-12-04T08:17:00Z,PASS,1643,,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1007,2026-12-04T08:17:00Z,PASS,3216,,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1007,2026-12-04T08:27:00Z,PASS,2827,,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1007,2026-12-04T08:29:00Z,PASS,3781,,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1007,2026-12-04T08:32:00Z,PASS,2929,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1007,2026-12-04T08:34:00Z,PASS,5259,,ci-chrome
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1007,2026-12-04T08:38:00Z,PASS,6251,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1007,2026-12-04T08:40:00Z,PASS,3043,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1008,2026-12-04T20:02:00Z,PASS,6926,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1008,2026-12-04T20:04:00Z,PASS,1908,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1008,2026-12-04T20:05:00Z,PASS,2649,,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1008,2026-12-04T20:10:00Z,FAIL,975,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1008,2026-12-04T20:12:00Z,FAIL,6997,502 Bad Gateway from payments-api,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1008,2026-12-04T20:12:00Z,PASS,3636,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1008,2026-12-04T20:12:00Z,PASS,2772,,ci-firefox
+tests/reports/test_export.py::test_export_report_pdf,build-1008,2026-12-04T20:14:00Z,PASS,5667,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1008,2026-12-04T20:22:00Z,PASS,3287,,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1008,2026-12-04T20:24:00Z,PASS,2675,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1008,2026-12-04T20:34:00Z,FAIL,10073,TimeoutError: Timed out 5000ms waiting for selector '#chart-widget' to be visible,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1008,2026-12-04T20:34:00Z,PASS,2908,,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1008,2026-12-04T20:35:00Z,PASS,3297,,ci-firefox
+tests/reports/test_export.py::test_export_report_pdf,build-1009,2026-12-05T08:01:00Z,FAIL,5099,SessionNotCreatedException: Selenium hub not responding (connection refused),staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1009,2026-12-05T08:06:00Z,FAIL,1025,AssertionError: expected 8.25 but got 8.5,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1009,2026-12-05T08:08:00Z,PASS,7924,,staging
+tests/auth/test_login.py::test_logout,build-1009,2026-12-05T08:10:00Z,PASS,1858,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1009,2026-12-05T08:16:00Z,PASS,2489,,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1009,2026-12-05T08:17:00Z,PASS,2496,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1009,2026-12-05T08:21:00Z,PASS,3594,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1009,2026-12-05T08:23:00Z,PASS,6012,,staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1009,2026-12-05T08:25:00Z,PASS,3378,,staging
+tests/catalog/test_search.py::test_search_products,build-1009,2026-12-05T08:29:00Z,PASS,2507,,staging
+tests/auth/test_login.py::test_login_valid_user,build-1009,2026-12-05T08:34:00Z,PASS,2910,,staging
+tests/orders/test_history.py::test_order_history_pagination,build-1009,2026-12-05T08:34:00Z,PASS,2639,,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1009,2026-12-05T08:37:00Z,FAIL,8532,TimeoutError: waiting for element '.widget-grid' to become visible exceeded 5000ms,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1010,2026-12-05T20:06:00Z,PASS,8391,,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1010,2026-12-05T20:06:00Z,FAIL,3912,AssertionError: expected stock 9 but was 10 (concurrent update lost),ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1010,2026-12-05T20:09:00Z,PASS,2477,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1010,2026-12-05T20:15:00Z,PASS,1818,,ci-chrome
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1010,2026-12-05T20:15:00Z,FAIL,6109,"ReadTimeout: HTTPSConnectionPool(host='payments.internal', port=443): Read timed out.",ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1010,2026-12-05T20:19:00Z,FAIL,921,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1010,2026-12-05T20:21:00Z,PASS,2071,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1010,2026-12-05T20:25:00Z,PASS,5026,,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1010,2026-12-05T20:28:00Z,PASS,3122,,ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1010,2026-12-05T20:32:00Z,FAIL,8828,AssertionError: expected widget count 6 but was 3 (page still loading),ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1010,2026-12-05T20:35:00Z,PASS,2622,,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1010,2026-12-05T20:38:00Z,PASS,3081,,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1010,2026-12-05T20:38:00Z,FAIL,2498,AssertionError: user qa.user@example.com already exists,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1011,2026-12-06T08:00:00Z,PASS,3285,,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1011,2026-12-06T08:00:00Z,PASS,2881,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1011,2026-12-06T08:04:00Z,FAIL,8566,TimeoutError: Timed out 5000ms waiting for selector '#chart-widget' to be visible,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1011,2026-12-06T08:09:00Z,PASS,3030,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1011,2026-12-06T08:16:00Z,PASS,2498,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1011,2026-12-06T08:17:00Z,PASS,3499,,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1011,2026-12-06T08:20:00Z,PASS,3098,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1011,2026-12-06T08:24:00Z,PASS,1618,,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1011,2026-12-06T08:24:00Z,FAIL,920,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/reports/test_export.py::test_export_report_pdf,build-1011,2026-12-06T08:29:00Z,PASS,5549,,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1011,2026-12-06T08:30:00Z,PASS,7973,,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1011,2026-12-06T08:33:00Z,PASS,3204,,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1011,2026-12-06T08:37:00Z,PASS,5898,,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1012,2026-12-06T20:03:00Z,PASS,7427,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1012,2026-12-06T20:04:00Z,FAIL,5679,"ReadTimeout: HTTPSConnectionPool(host='payments.internal', port=443): Read timed out.",staging
+tests/catalog/test_search.py::test_search_products,build-1012,2026-12-06T20:07:00Z,PASS,2740,,staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1012,2026-12-06T20:07:00Z,PASS,3560,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1012,2026-12-06T20:07:00Z,PASS,3321,,staging
+tests/auth/test_login.py::test_login_valid_user,build-1012,2026-12-06T20:10:00Z,PASS,3448,,staging
+tests/orders/test_history.py::test_order_history_pagination,build-1012,2026-12-06T20:10:00Z,PASS,2352,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1012,2026-12-06T20:12:00Z,FAIL,872,AssertionError: expected 8.25 but got 8.5,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1012,2026-12-06T20:28:00Z,PASS,2156,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1012,2026-12-06T20:33:00Z,PASS,3355,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1012,2026-12-06T20:34:00Z,PASS,5949,,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1012,2026-12-06T20:36:00Z,FAIL,9555,TimeoutError: Timed out 5000ms waiting for selector '#chart-widget' to be visible,staging
+tests/auth/test_login.py::test_logout,build-1012,2026-12-06T20:40:00Z,PASS,1675,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1013,2026-12-07T08:04:00Z,PASS,5379,,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1013,2026-12-07T08:05:00Z,PASS,3743,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1013,2026-12-07T08:07:00Z,PASS,8646,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1013,2026-12-07T08:14:00Z,PASS,1901,,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1013,2026-12-07T08:16:00Z,PASS,2966,,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1013,2026-12-07T08:21:00Z,PASS,3390,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1013,2026-12-07T08:25:00Z,PASS,4462,,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1013,2026-12-07T08:27:00Z,PASS,2437,,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1013,2026-12-07T08:33:00Z,PASS,3816,,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1013,2026-12-07T08:34:00Z,PASS,2741,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1013,2026-12-07T08:38:00Z,PASS,2937,,ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1013,2026-12-07T08:39:00Z,PASS,4216,,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1013,2026-12-07T08:40:00Z,FAIL,785,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1014,2026-12-07T20:01:00Z,PASS,5343,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1014,2026-12-07T20:03:00Z,PASS,1899,,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1014,2026-12-07T20:04:00Z,PASS,7567,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1014,2026-12-07T20:09:00Z,PASS,2120,,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1014,2026-12-07T20:13:00Z,PASS,2986,,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1014,2026-12-07T20:15:00Z,FAIL,5401,ECONNRESET: connection reset by peer calling /v1/charge,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1014,2026-12-07T20:19:00Z,FAIL,830,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1014,2026-12-07T20:21:00Z,PASS,2795,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1014,2026-12-07T20:26:00Z,PASS,3043,,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1014,2026-12-07T20:28:00Z,PASS,3600,,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1014,2026-12-07T20:34:00Z,FAIL,2466,AssertionError: user qa.user@example.com already exists,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1014,2026-12-07T20:36:00Z,PASS,4293,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1014,2026-12-07T20:36:00Z,PASS,2901,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1015,2026-12-08T08:02:00Z,PASS,1653,,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1015,2026-12-08T08:09:00Z,PASS,8236,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1015,2026-12-08T08:12:00Z,PASS,3283,,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1015,2026-12-08T08:13:00Z,PASS,4634,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1015,2026-12-08T08:15:00Z,PASS,3288,,staging
+tests/auth/test_login.py::test_login_valid_user,build-1015,2026-12-08T08:21:00Z,PASS,3638,,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1015,2026-12-08T08:23:00Z,PASS,2432,,staging
+tests/catalog/test_search.py::test_search_products,build-1015,2026-12-08T08:27:00Z,PASS,2297,,staging
+tests/orders/test_history.py::test_order_history_pagination,build-1015,2026-12-08T08:28:00Z,PASS,3041,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1015,2026-12-08T08:29:00Z,FAIL,4631,SessionNotCreatedException: Selenium hub not responding (connection refused),staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1015,2026-12-08T08:32:00Z,PASS,3730,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1015,2026-12-08T08:34:00Z,PASS,6172,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1015,2026-12-08T08:38:00Z,FAIL,994,AssertionError: expected 8.25 but got 8.5,staging
+tests/catalog/test_search.py::test_search_products,build-1016,2026-12-08T20:00:00Z,PASS,2333,,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1016,2026-12-08T20:09:00Z,PASS,2459,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1016,2026-12-08T20:16:00Z,PASS,4703,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1016,2026-12-08T20:19:00Z,PASS,7947,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1016,2026-12-08T20:19:00Z,PASS,2395,,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1016,2026-12-08T20:21:00Z,PASS,2525,,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1016,2026-12-08T20:24:00Z,PASS,2818,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1016,2026-12-08T20:25:00Z,PASS,1964,,ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1016,2026-12-08T20:25:00Z,FAIL,9068,TimeoutError: waiting for element '.widget-grid' to become visible exceeded 5000ms,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1016,2026-12-08T20:28:00Z,PASS,3927,,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1016,2026-12-08T20:31:00Z,FAIL,3488,KeyError: 'refund_id',ci-chrome
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1016,2026-12-08T20:36:00Z,PASS,7010,,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1016,2026-12-08T20:36:00Z,FAIL,982,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1017,2026-12-09T08:01:00Z,FAIL,3248,KeyError: 'refund_id',ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1017,2026-12-09T08:02:00Z,FAIL,2261,NoSuchElementException: Unable to locate element: css selector .btn-add-cart,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1017,2026-12-09T08:07:00Z,PASS,3042,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1017,2026-12-09T08:13:00Z,PASS,1674,,ci-firefox
+tests/reports/test_export.py::test_export_report_pdf,build-1017,2026-12-09T08:13:00Z,PASS,5011,,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1017,2026-12-09T08:16:00Z,PASS,2953,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1017,2026-12-09T08:17:00Z,PASS,2861,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1017,2026-12-09T08:20:00Z,FAIL,9249,AssertionError: expected widget count 6 but was 3 (page still loading),ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1017,2026-12-09T08:22:00Z,PASS,2812,,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1017,2026-12-09T08:22:00Z,FAIL,976,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1017,2026-12-09T08:26:00Z,FAIL,20721,TimeoutError: timed out waiting for password reset email (30s),ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1017,2026-12-09T08:30:00Z,PASS,5721,,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1017,2026-12-09T08:30:00Z,PASS,3755,,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1018,2026-12-09T20:02:00Z,PASS,3299,,staging
+tests/catalog/test_search.py::test_search_products,build-1018,2026-12-09T20:11:00Z,PASS,2968,,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1018,2026-12-09T20:13:00Z,PASS,2687,,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1018,2026-12-09T20:14:00Z,PASS,8480,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1018,2026-12-09T20:14:00Z,FAIL,2897,KeyError: 'refund_id',staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1018,2026-12-09T20:19:00Z,PASS,2726,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1018,2026-12-09T20:23:00Z,FAIL,908,AssertionError: expected 8.25 but got 8.5,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1018,2026-12-09T20:24:00Z,FAIL,5607,SessionNotCreatedException: Selenium hub not responding (connection refused),staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1018,2026-12-09T20:27:00Z,FAIL,5445,502 Bad Gateway from payments-api,staging
+tests/orders/test_history.py::test_order_history_pagination,build-1018,2026-12-09T20:31:00Z,PASS,2700,,staging
+tests/auth/test_login.py::test_logout,build-1018,2026-12-09T20:36:00Z,PASS,2023,,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1018,2026-12-09T20:39:00Z,FAIL,8391,TimeoutError: Timed out 5000ms waiting for selector '#chart-widget' to be visible,staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1018,2026-12-09T20:40:00Z,PASS,3764,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1019,2026-12-10T08:03:00Z,PASS,6034,,ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1019,2026-12-10T08:04:00Z,PASS,4710,,ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1019,2026-12-10T08:06:00Z,PASS,2531,,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1019,2026-12-10T08:06:00Z,PASS,2605,,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1019,2026-12-10T08:15:00Z,FAIL,3205,KeyError: 'refund_id',ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1019,2026-12-10T08:17:00Z,FAIL,3633,OptimisticLockError: version conflict (409) while updating inventory item,ci-chrome
+tests/users/test_signup.py::test_create_user_unique_email,build-1019,2026-12-10T08:18:00Z,PASS,2748,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1019,2026-12-10T08:20:00Z,PASS,2003,,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1019,2026-12-10T08:21:00Z,FAIL,783,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1019,2026-12-10T08:26:00Z,PASS,4854,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1019,2026-12-10T08:28:00Z,PASS,7520,,ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1019,2026-12-10T08:34:00Z,PASS,3420,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1019,2026-12-10T08:38:00Z,PASS,2649,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1020,2026-12-10T20:05:00Z,PASS,4813,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1020,2026-12-10T20:09:00Z,FAIL,2741,StaleElementReferenceException: element is not attached to the page document,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1020,2026-12-10T20:15:00Z,PASS,3724,,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1020,2026-12-10T20:19:00Z,PASS,2889,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1020,2026-12-10T20:22:00Z,FAIL,9146,AssertionError: expected widget count 6 but was 3 (page still loading),ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1020,2026-12-10T20:24:00Z,PASS,2839,,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1020,2026-12-10T20:24:00Z,PASS,2631,,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1020,2026-12-10T20:25:00Z,FAIL,5453,"ReadTimeout: HTTPSConnectionPool(host='payments.internal', port=443): Read timed out.",ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1020,2026-12-10T20:26:00Z,FAIL,768,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1020,2026-12-10T20:27:00Z,PASS,8007,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1020,2026-12-10T20:27:00Z,PASS,2327,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1020,2026-12-10T20:31:00Z,PASS,1644,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1020,2026-12-10T20:37:00Z,FAIL,3108,KeyError: 'refund_id',ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1021,2026-12-11T08:05:00Z,FAIL,3912,OptimisticLockError: version conflict (409) while updating inventory item,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1021,2026-12-11T08:06:00Z,PASS,6759,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1021,2026-12-11T08:06:00Z,FAIL,987,AssertionError: expected 8.25 but got 8.5,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1021,2026-12-11T08:15:00Z,PASS,2706,,staging
+tests/auth/test_login.py::test_login_valid_user,build-1021,2026-12-11T08:18:00Z,PASS,2795,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1021,2026-12-11T08:22:00Z,FAIL,5979,OutOfMemoryError: container killed (OOMKilled) while rendering PDF,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1021,2026-12-11T08:23:00Z,PASS,4566,,staging
+tests/auth/test_login.py::test_logout,build-1021,2026-12-11T08:29:00Z,PASS,1743,,staging
+tests/catalog/test_search.py::test_search_products,build-1021,2026-12-11T08:32:00Z,PASS,2866,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1021,2026-12-11T08:35:00Z,FAIL,3170,KeyError: 'refund_id',staging
+tests/orders/test_history.py::test_order_history_pagination,build-1021,2026-12-11T08:38:00Z,PASS,2889,,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1021,2026-12-11T08:39:00Z,PASS,8083,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1021,2026-12-11T08:39:00Z,PASS,3250,,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1022,2026-12-11T20:00:00Z,PASS,2818,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1022,2026-12-11T20:04:00Z,PASS,4769,,ci-chrome
+tests/orders/test_history.py::test_order_history_pagination,build-1022,2026-12-11T20:05:00Z,PASS,2497,,ci-chrome
+tests/auth/test_login.py::test_logout,build-1022,2026-12-11T20:08:00Z,PASS,1607,,ci-chrome
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1022,2026-12-11T20:08:00Z,FAIL,6267,502 Bad Gateway from payments-api,ci-chrome
+tests/catalog/test_search.py::test_search_products,build-1022,2026-12-11T20:09:00Z,PASS,2684,,ci-chrome
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1022,2026-12-11T20:09:00Z,FAIL,3377,AssertionError: expected stock 9 but was 10 (concurrent update lost),ci-chrome
+tests/cart/test_cart.py::test_add_to_cart_button,build-1022,2026-12-11T20:11:00Z,PASS,2662,,ci-chrome
+tests/auth/test_reset.py::test_password_reset_email,build-1022,2026-12-11T20:13:00Z,PASS,6862,,ci-chrome
+tests/profile/test_profile.py::test_new_profile_page,build-1022,2026-12-11T20:17:00Z,FAIL,2393,AssertionError: expected widget count 6 but was 3 (page still loading),ci-chrome
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1022,2026-12-11T20:19:00Z,FAIL,10825,TimeoutError: waiting for element '.widget-grid' to become visible exceeded 5000ms,ci-chrome
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1022,2026-12-11T20:23:00Z,FAIL,882,AssertionError: expected 8.25 but got 8.5,ci-chrome
+tests/payments/test_refund.py::test_payment_refund,build-1022,2026-12-11T20:27:00Z,FAIL,3330,KeyError: 'refund_id',ci-chrome
+tests/auth/test_login.py::test_login_valid_user,build-1022,2026-12-11T20:39:00Z,PASS,3516,,ci-chrome
+tests/reports/test_export.py::test_export_report_pdf,build-1023,2026-12-12T08:02:00Z,PASS,5638,,ci-firefox
+tests/auth/test_reset.py::test_password_reset_email,build-1023,2026-12-12T08:05:00Z,PASS,7249,,ci-firefox
+tests/catalog/test_search.py::test_search_products,build-1023,2026-12-12T08:10:00Z,PASS,2501,,ci-firefox
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1023,2026-12-12T08:15:00Z,PASS,5788,,ci-firefox
+tests/cart/test_cart.py::test_add_to_cart_button,build-1023,2026-12-12T08:21:00Z,PASS,2057,,ci-firefox
+tests/auth/test_login.py::test_login_valid_user,build-1023,2026-12-12T08:23:00Z,PASS,3570,,ci-firefox
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1023,2026-12-12T08:26:00Z,PASS,3042,,ci-firefox
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1023,2026-12-12T08:29:00Z,FAIL,936,AssertionError: expected 8.25 but got 8.5,ci-firefox
+tests/profile/test_profile.py::test_new_profile_page,build-1023,2026-12-12T08:30:00Z,PASS,2364,,ci-firefox
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1023,2026-12-12T08:33:00Z,PASS,4699,,ci-firefox
+tests/auth/test_login.py::test_logout,build-1023,2026-12-12T08:35:00Z,PASS,1663,,ci-firefox
+tests/payments/test_refund.py::test_payment_refund,build-1023,2026-12-12T08:35:00Z,FAIL,3791,KeyError: 'refund_id',ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1023,2026-12-12T08:36:00Z,PASS,2480,,ci-firefox
+tests/users/test_signup.py::test_create_user_unique_email,build-1023,2026-12-12T08:37:00Z,PASS,2647,,ci-firefox
+tests/orders/test_history.py::test_order_history_pagination,build-1024,2026-12-12T20:01:00Z,PASS,2770,,staging
+tests/inventory/test_stock.py::test_inventory_concurrent_update,build-1024,2026-12-12T20:03:00Z,PASS,3464,,staging
+tests/auth/test_login.py::test_login_valid_user,build-1024,2026-12-12T20:04:00Z,PASS,3274,,staging
+tests/auth/test_reset.py::test_password_reset_email,build-1024,2026-12-12T20:04:00Z,PASS,7036,,staging
+tests/reports/test_export.py::test_export_report_pdf,build-1024,2026-12-12T20:12:00Z,PASS,5901,,staging
+tests/dashboard/test_widgets.py::test_dashboard_widgets_load,build-1024,2026-12-12T20:19:00Z,PASS,4490,,staging
+tests/cart/test_cart.py::test_add_to_cart_button,build-1024,2026-12-12T20:26:00Z,PASS,2603,,staging
+tests/tax/test_tax.py::test_legacy_tax_calc,build-1024,2026-12-12T20:27:00Z,FAIL,955,AssertionError: expected 8.25 but got 8.5,staging
+tests/users/test_signup.py::test_create_user_unique_email,build-1024,2026-12-12T20:28:00Z,PASS,2745,,staging
+tests/payments/test_refund.py::test_payment_refund,build-1024,2026-12-12T20:29:00Z,FAIL,3132,KeyError: 'refund_id',staging
+tests/catalog/test_search.py::test_search_products,build-1024,2026-12-12T20:33:00Z,PASS,2630,,staging
+tests/checkout/test_payment.py::test_checkout_payment_flow,build-1024,2026-12-12T20:35:00Z,FAIL,6094,502 Bad Gateway from payments-api,staging
+tests/auth/test_login.py::test_logout,build-1024,2026-12-12T20:37:00Z,PASS,1821,,staging
+tests/profile/test_profile.py::test_new_profile_page,build-1024,2026-12-12T20:37:00Z,PASS,2305,,staging
